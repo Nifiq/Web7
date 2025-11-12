@@ -35,7 +35,7 @@ body {
 
 .gallery img {
   width: 100%;
-  height: 300px;
+  height: 350px;
   object-fit: cover;
   border-radius: 10px;
   display: block;
@@ -73,11 +73,23 @@ body {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .gallery-wrapper {
-    gap: 5px;
+    width: 100%;
+    max-width: none;
   }
-  .gallery {
-    width: 80%;
+
+  .arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .arrow.left {
+    left: 5px;
+  }
+
+  .arrow.right {
+    right: 5px;
   }
 }

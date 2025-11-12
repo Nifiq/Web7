@@ -13,9 +13,11 @@ $(document).ready(function () {
             {
                 breakpoint: 768,
                 settings: {
-                    centerMode: true,
+                    centerMode: false,
+                    variableWidth: false,
+                    adaptiveHeight: false,
+                    slidesToShow: 1,
                     centerPadding: "0",
-                    slidesToShow: 1
                 }
             }
         ],
